@@ -1,4 +1,4 @@
-# Break Buddy
+# BreakBuddy
 
 Chrome extension + marketing site for **Break Buddy** — a cinematic screen-break tool for focused browsing.
 
