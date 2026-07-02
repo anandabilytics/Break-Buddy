@@ -2,7 +2,7 @@
 
 Chrome extension + marketing site for **Break Buddy** — a cinematic screen-break tool for focused browsing.
 
-## Repository structure
+## Repository structur
 
 ```
 Break-Buddy/
