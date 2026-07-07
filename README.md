@@ -52,7 +52,7 @@ npm run build
 
 ---
 
-## Deploy to Vercel
+## Deploy t
 
 **Do not commit the ZIP.** It is generated automatically during `npm run build` from
 `../extension/` via the `prebuild` script.
