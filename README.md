@@ -12,7 +12,7 @@ Break-Buddy/
 
 ---
 
-## Extension
+## Extensi
 
 **Path:** `extension/`
 
